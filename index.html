@@ -1,0 +1,34 @@
+\<!DOCTYPE html>
+
+\<html> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1.0"> \<title>NEXUS\</title>
+
+\<style> \* {   box-sizing: border-box; }  body {   background: #080808;   color: white;   font-family: Arial, sans-serif;   text-align: center;   margin: 0; }  header {   padding: 35px;   border-bottom: 1px solid #292929; }  h1 {   color: #ff2020;   font-size: 55px;   letter-spacing: 12px;   margin: 0; }  .subtitle {   color: #888;   letter-spacing: 3px; }  .box {   background: #151515;   border: 1px solid #292929;   margin: 35px auto;   padding: 25px;   width: 85%;   max-width: 650px;   border-radius: 15px; }  input {   padding: 15px;   width: 70%;   border-radius: 8px;   border: 1px solid red;   background: #080808;   color: white; }  button {   padding: 15px;   background: #e00000;   color: white;   border: none;   border-radius: 8px;   cursor: pointer; }  button\:hover {   background: #ff3030; }  a {   color: #ff3030;   text-decoration: none;   display: inline-block;   margin: 12px; }  a\:hover {   color: white; }  footer {   color: #555;   padding: 30px; } \</style>
+
+\</head>
+
+\<body>
+
+\<header> \<h1>NEXUS\</h1> \<p class="subtitle">YOUR DIGITAL SPACE\</p> \</header>
+
+\<div class="box"> \<h2>Website Search\</h2>
+
+\<input id="search" placeholder="Enter a website...">
+
+\<button onclick="go()">GO\</button>
+
+\</div>
+
+\<div class="box"> \<h2>Quick Access\</h2>
+
+\<a href="[https://poki.com](https://poki.com)">POKI\</a>
+\<a href="[https://crazygames.com](https://crazygames.com)">CRAZY GAMES\</a>
+\<a href="[https://gamepix.com](https://gamepix.com)">GAMEPIX\</a>
+\<a href="[https://scratch.mit.edu](https://scratch.mit.edu)">SCRATCH\</a>
+
+\</div>
+
+\<footer> NEXUS © 2026 \</footer>
+
+\<script> function go() {   let value = document.getElementById("search").value.trim();    if (!value) return;    if (!/^https?:\\/\\//i.test(value)) {     value = "https\://" + value;   }    try {     const url = new URL(value);      if (!["https:", "http:"].includes(url.protocol)) return;      window\.open(url.href, "\_blank");   } catch {     alert("Enter a valid website.");   } } \</script>
+
+\</body> \</html>
